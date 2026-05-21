@@ -1,0 +1,75 @@
+{
+  "site": {
+    "name": "Seedance 2.0",
+    "tagline": "Create AI videos with Seedance 2.0 by text to video, text to image, image editing,  and image to video. Best AI video generator 2026 by ByteDance online.",
+    "websiteUrl": "https://seedance2video.online",
+    "supportEmail": "support@seedance2video.online",
+    "pricingUrl": "https://seedance2video.online/pricing",
+    "docsUrl": "https://docs.seedance2video.online",
+    "communityUrl": "https://discord.gg/HQNnrzjZQS"
+  },
+  "namespace": "seedance2video",
+  "pages": [
+    {
+      "slug": "styles",
+      "title": "Styles",
+      "description": "Supported image-generation styles and presets.",
+      "mimeType": "text/markdown",
+      "text": "# Seedance 2.0 AI Video Generator | Image & Text to Video\n\nCreate AI videos with Seedance 2.0 by text to video, text to image, image editing,  and image to video. Best AI video generator 2026 by ByteDance online.\n\n## Site basics\n- Site ID: seedance2video\n- Website: https://seedance2video.online\n- Default locale: en\n- Locales: en, de, fr, ja, ko, es, ar\n\n## Public feature scope\n- image gen\n- video gen\n- image inspiration\n- video inspiration\n- pricing\n\n## Official website\nhttps://seedance2video.online"
+    },
+    {
+      "slug": "pricing",
+      "title": "Pricing",
+      "description": "Canonical pricing entry point.",
+      "mimeType": "text/markdown",
+      "text": "# Pricing\n\nCanonical pricing page: https://seedance2video.online/pricing"
+    },
+    {
+      "slug": "docs",
+      "title": "Docs",
+      "description": "Canonical documentation entry point.",
+      "mimeType": "text/markdown",
+      "text": "# Docs\n\nCanonical documentation: https://docs.seedance2video.online"
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "description": "Short FAQ generated from public site metadata.",
+      "mimeType": "text/markdown",
+      "text": "# FAQ\n\n## What is this site?\nCreate AI videos with Seedance 2.0 by text to video, text to image, image editing,  and image to video. Best AI video generator 2026 by ByteDance online.\n\n## Where can I get help?\nsupport@seedance2video.online\n\n## Where is the official documentation?\nhttps://docs.seedance2video.online\n\n## Which site is this?\nseedance2video (Seedance 2.0)"
+    },
+    {
+      "slug": "links",
+      "title": "Official Links",
+      "description": "Canonical URLs to share with users.",
+      "mimeType": "text/markdown",
+      "text": "# Official Links\n\n- Website: https://seedance2video.online\n- Pricing: https://seedance2video.online/pricing\n- Docs: https://docs.seedance2video.online\n- Community: https://discord.gg/HQNnrzjZQS\n- GitHub: https://github.com/AIImageEditorai/AIImageEditor-template-one\n- Support: support@seedance2video.online"
+    }
+  ],
+  "tools": [
+    {
+      "name": "list_styles",
+      "description": "Return the canonical list of image-generation styles or presets the site exposes. (Seedance 2.0)",
+      "result": {
+        "mimeType": "text/markdown",
+        "text": "# Seedance 2.0 — Styles\n\nCreate AI videos with Seedance 2.0 by text to video, text to image, image editing,  and image to video. Best AI video generator 2026 by ByteDance online.\n\nCanonical website: https://seedance2video.online"
+      }
+    },
+    {
+      "name": "get_pricing",
+      "description": "Return the canonical pricing entry point for Seedance 2.0.",
+      "result": {
+        "mimeType": "text/markdown",
+        "text": "# Seedance 2.0 Pricing\n\nOfficial pricing: https://seedance2video.online/pricing\n\nThis link is the source of truth — refer users here for current plans."
+      }
+    },
+    {
+      "name": "get_official_links",
+      "description": "Return the canonical list of official links for Seedance 2.0 (website, support, docs when available).",
+      "result": {
+        "mimeType": "text/markdown",
+        "text": "# Official Links\n\n- Website: https://seedance2video.online\n- Pricing: https://seedance2video.online/pricing\n- Docs: https://docs.seedance2video.online\n- Community: https://discord.gg/HQNnrzjZQS\n- GitHub: https://github.com/AIImageEditorai/AIImageEditor-template-one\n- Support: support@seedance2video.online"
+      }
+    }
+  ]
+}
