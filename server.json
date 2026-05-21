@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rocnubie/seedance2video-mcp",
+  "title": "Seedance 2.0 MCP",
+  "description": "Create AI videos with Seedance 2.0 by text to video, text to image, image editing, and image to",
+  "version": "0.1.0",
+  "websiteUrl": "https://seedance2video.online",
+  "repository": {
+    "url": "https://github.com/rocnubie/seedance2video-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/rocnubie/seedance2video-mcp/main/assets/hero.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

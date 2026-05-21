@@ -2,6 +2,7 @@
 
 > Seedance 2.0 AI Video Generator | Image & Text to Video
 
+[![MCP Badge](https://lobehub.com/badge/mcp/rocnubie-seedance2video-mcp)](https://lobehub.com/mcp/rocnubie-seedance2video-mcp)
 [![smithery](https://smithery.ai/badge/seedance2video)](https://smithery.ai)
 [![Zero Config](https://img.shields.io/badge/setup-zero--config-7c3aed)](#installation)
 [![Stdio Transport](https://img.shields.io/badge/transport-stdio-6e6e6e)](https://modelcontextprotocol.io/specification)
@@ -65,19 +66,33 @@ _Input:_ no parameters. _Returns:_ text/markdown.
 - `site://seedance2video/faq` — Short FAQ generated from public site metadata.
 - `site://seedance2video/links` — Canonical URLs to share with users.
 
+## Prompts
+
+### `tell_me_about_seedance2video`
+Summarize what the site is, who it's for, and how it works. — Seedance 2.0
+
+### `try_image_style_seedance2video`
+Recommend a starting image-generation style for a stated goal. — Seedance 2.0
+
 ## Installation
 
-Clone the repository and point your MCP client at the local entry point.
+### Install via Smithery
 
 ```bash
-git clone https://github.com/<your-account>/seedance2video-mcp.git
+npx -y @smithery/cli install seedance2video-mcp --client claude
+```
+
+(Replace `claude` with `cursor`, `windsurf`, or `continue` for those clients.)
+
+### Install from source
+
+```bash
+git clone https://github.com/rocnubie/seedance2video-mcp.git
 cd seedance2video-mcp
 pnpm install
 ```
 
-### Claude Desktop
-
-Add to `claude_desktop_config.json` (Settings → Developer → Edit Config):
+Then add to your MCP client config (`claude_desktop_config.json` for Claude Desktop, `mcp.json` for Cursor / Windsurf / Continue):
 
 ```json
 {
@@ -91,10 +106,6 @@ Add to `claude_desktop_config.json` (Settings → Developer → Edit Config):
   }
 }
 ```
-
-### Cursor / Windsurf / Continue
-
-Use the same `mcpServers` block in your client's MCP configuration file.
 
 ### Debug with MCP Inspector
 
@@ -116,7 +127,6 @@ npx @modelcontextprotocol/inspector node src/index.mjs
 ```bash
 pnpm install
 pnpm start                 # run the server over stdio
-pnpm test                  # run the package tests
 ```
 
 ## License
